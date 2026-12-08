@@ -39,6 +39,9 @@ export default function Footer() {
                 <Link href="/about" className="text-slate-300 hover:text-white transition-colors">About Us</Link>
               </li>
               <li>
+                <Link href="/dosh" className="text-slate-300 hover:text-white transition-colors">DOSH Compliance Guides</Link>
+              </li>
+              <li>
                 <Link href="/blog" className="text-slate-300 hover:text-white transition-colors">Blog</Link>
               </li>
               <li>
