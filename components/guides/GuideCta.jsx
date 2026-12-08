@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-export default function DoshCta({ service }) {
+export default function GuideCta({ service }) {
   return (
     <div className="mb-12 rounded-xl bg-gradient-to-br from-blue-900 to-slate-900 p-8 text-white">
       <h2 className="text-2xl font-bold mb-3">{service?.heading || 'Need help getting compliant?'}</h2>

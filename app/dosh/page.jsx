@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import Footer from '../../components/shared/Footer';
-import DoshCta from '../../components/dosh/DoshCta';
-import JsonLd from '../../components/dosh/JsonLd';
+import GuideCta from '../../components/guides/GuideCta';
+import JsonLd from '../../components/guides/JsonLd';
 import { regulations, recurringObligations, getRegulation, SITE_URL } from '../../lib/dosh/regulations';
 
 const title = 'DOSH Compliance Guides: Kenya OSH Act & Legal Notices | Mvono Consultants';
@@ -73,7 +73,7 @@ export default function DoshHubPage() {
           </div>
         </div>
 
-        <div className="container mx-auto px-4 max-w-5xl py-14">
+        <div className="container mx-auto px-4 max-w-5xl !py-14">
           <section className="mb-16">
             <p className="text-lg text-slate-700 leading-relaxed max-w-3xl">
               The Directorate of Occupational Safety and Health Services (DOSHS) enforces the Occupational Safety and Health
@@ -143,7 +143,7 @@ export default function DoshHubPage() {
             </div>
           </section>
 
-          <DoshCta />
+          <GuideCta />
 
           <p className="rounded-lg bg-slate-50 p-5 text-sm text-slate-600">
             These guides summarise the law for employers. They are not legal advice and do not replace the official text.
