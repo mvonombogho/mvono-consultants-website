@@ -41,7 +41,8 @@ export default function IndustryPage({ industry: ind }) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-        { '@type': 'ListItem', position: 2, name: ind.name, item: url },
+        { '@type': 'ListItem', position: 2, name: 'Industries', item: `${SITE_URL}/industries` },
+        { '@type': 'ListItem', position: 3, name: ind.name, item: url },
       ],
     },
     {
@@ -60,6 +61,8 @@ export default function IndustryPage({ industry: ind }) {
           <div className="container mx-auto px-4 max-w-5xl">
             <nav aria-label="Breadcrumb" className="text-sm text-blue-200 mb-6">
               <Link href="/" className="hover:text-white">Home</Link>
+              <span className="mx-2">/</span>
+              <Link href="/industries" className="hover:text-white">Industries</Link>
               <span className="mx-2">/</span>
               <span className="text-white">{ind.name}</span>
             </nav>
