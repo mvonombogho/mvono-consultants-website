@@ -18,7 +18,7 @@ const companyProfile = {
   name: 'Mvono Consultants',
   established: '2009',
   email: 'sales@mvonoconsultants.com',
-  phone: '+254 720 270 694',
+  phone: '+254 701 868 849',
   address: 'Nairobi, Kenya',
   website: 'www.mvonoconsultants.com',
   description: 'A wholly Kenyan owned consultancy firm specializing in the management of safety, energy, and plant systems.',

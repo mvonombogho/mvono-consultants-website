@@ -52,7 +52,7 @@ async function createTestBlogContent() {
         'Environmental Impact Assessment Specialist'
       ],
       email: 'sales@mvonoconsultants.com',
-      phone: '+254 720 270 694',
+      phone: '+254 701 868 849',
       order: 1
     })
 
@@ -455,7 +455,7 @@ async function createTestBlogContent() {
           children: [
             {
               _type: 'span',
-              text: 'Contact us today at sales@mvonoconsultants.com or +254 720 270 694 to schedule your fire safety audit and take the first step toward enhanced workplace safety and regulatory compliance.'
+              text: 'Contact us today at sales@mvonoconsultants.com or +254 701 868 849 to schedule your fire safety audit and take the first step toward enhanced workplace safety and regulatory compliance.'
             }
           ]
         }

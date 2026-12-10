@@ -42,7 +42,7 @@ export default function NewEmailTemplatePage() {
 <p>If you have any questions, please don't hesitate to contact us.</p>
 <p>Best regards,</p>
 <p>Mvono Consultants Team</p>
-<p>Phone: +254 720 270 694</p>
+<p>Phone: +254 701 868 849</p>
 <p>Email: sales@mvonoconsultants.com</p>
   `)
   

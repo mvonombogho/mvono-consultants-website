@@ -122,10 +122,10 @@ export default function Footer() {
               <li className="flex items-center">
                 <FaPhone className="text-primary-400 mr-3" />
                 <a 
-                  href="tel:+254720270694" 
+                  href="tel:+254701868849" 
                   className="text-gray-300 hover:text-primary-300 transition-colors"
                 >
-                  +254 720 270 694
+                  +254 701 868 849
                 </a>
               </li>
               <li className="flex items-center">

@@ -53,10 +53,10 @@ export default function Navbar({ activePage }) {
             About
           </Link>
           <Link 
-            href="/dosh" 
-            className={`text-sm font-medium ${activePage === 'dosh' ? 'text-blue-700' : 'text-slate-700 hover:text-blue-700'}`}
+            href="/guides" 
+            className={`text-sm font-medium ${activePage === 'guides' ? 'text-blue-700' : 'text-slate-700 hover:text-blue-700'}`}
           >
-            DOSH Guides
+            Guides
           </Link>
           <Link 
             href="/blog" 
@@ -117,11 +117,11 @@ export default function Navbar({ activePage }) {
               About
             </Link>
             <Link 
-              href="/dosh" 
-              className={`text-base font-medium ${activePage === 'dosh' ? 'text-blue-700' : 'text-slate-700'}`}
+              href="/guides" 
+              className={`text-base font-medium ${activePage === 'guides' ? 'text-blue-700' : 'text-slate-700'}`}
               onClick={() => setMobileMenuOpen(false)}
             >
-              DOSH Guides
+              Guides
             </Link>
             <Link 
               href="/blog" 
