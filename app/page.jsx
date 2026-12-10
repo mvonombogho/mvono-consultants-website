@@ -209,7 +209,7 @@ export default function Home() {
 
               <div className="bg-white rounded-xl shadow-lg p-6 border border-slate-100">
                 <h3 className="text-xl font-bold text-slate-900 mb-3">What industries does Mvono Consultants serve?</h3>
-                <p className="text-slate-600">We serve diverse industries including <Link href="/industries/manufacturing" className="text-blue-600 hover:text-blue-700">Manufacturing</Link>, Construction, Oil and Gas, Mining, Food Processing, Pharmaceuticals, Healthcare, Hospitality, and Education sectors across East Africa. Our client base includes Unga Group, Tata Chemicals, National Cement, and 200+ other companies.</p>
+                <p className="text-slate-600">We serve diverse industries including <Link href="/industries/manufacturing" className="text-blue-600 hover:text-blue-700">Manufacturing</Link>, Construction, Oil and Gas, Mining, Food Processing, Pharmaceuticals, Healthcare, <Link href="/industries/hotels-and-hospitality" className="text-blue-600 hover:text-blue-700">Hospitality</Link>, and Education sectors across East Africa. Our client base includes Unga Group, Tata Chemicals, National Cement, and 200+ other companies.</p>
               </div>
 
               <div className="bg-white rounded-xl shadow-lg p-6 border border-slate-100">
