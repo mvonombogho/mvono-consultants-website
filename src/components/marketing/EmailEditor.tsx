@@ -34,7 +34,7 @@ export default function EmailEditor({
       'paragraph': '<p>Paragraph text</p>',
       'link': '<a href="https://example.com">Link text</a>',
       'list': '<ul>\n  <li>Item 1</li>\n  <li>Item 2</li>\n  <li>Item 3</li>\n</ul>',
-      'button': '<a href="https://mvonoconsultants.com" style="display:inline-block; padding:10px 20px; background-color:#4f46e5; color:white; text-decoration:none; border-radius:4px; font-weight:bold;">Call to Action</a>',
+      'button': '<a href="https://www.mvonoconsultants.com" style="display:inline-block; padding:10px 20px; background-color:#4f46e5; color:white; text-decoration:none; border-radius:4px; font-weight:bold;">Call to Action</a>',
       'spacer': '<div style="height:20px"></div>',
       'divider': '<hr style="border:0; border-top:1px solid #e5e7eb; margin:20px 0;" />',
     }
