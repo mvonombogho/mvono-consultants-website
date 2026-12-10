@@ -157,7 +157,7 @@ Phase 8 is the final implementation phase of the Mvono Consultants Website and M
 - **Project Manager**: projects@mvonoconsultants.com
 - **Training Coordinator**: training@mvonoconsultants.com
 - **Technical Support**: support@mvonoconsultants.com
-- **Emergency Contact**: +254 720 270 694
+- **Emergency Contact**: +254 701 868 849
 
 ## Completion Signoff
 

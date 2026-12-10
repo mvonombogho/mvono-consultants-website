@@ -57,7 +57,7 @@ if /i "%ADD_VARS%"=="y" (
     
     echo # Site Configuration >> .env
     echo NEXT_PUBLIC_SITE_URL=https://www.mvonoconsultants.com >> .env
-    echo NEXT_PUBLIC_COMPANY_PHONE=+254 720 270 694 >> .env
+    echo NEXT_PUBLIC_COMPANY_PHONE=+254 701 868 849 >> .env
     echo NEXT_PUBLIC_COMPANY_EMAIL=sales@mvonoconsultants.com >> .env
     
     echo.

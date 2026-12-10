@@ -136,10 +136,10 @@ export default function ContactSection() {
                   <div>
                     <h4 className="font-medium text-gray-800 mb-1">Phone</h4>
                     <a 
-                      href="tel:+254720270694"
+                      href="tel:+254701868849"
                       className="text-primary-600 hover:text-primary-700 transition-colors"
                     >
-                      +254 720 270 694
+                      +254 701 868 849
                     </a>
                   </div>
                 </div>

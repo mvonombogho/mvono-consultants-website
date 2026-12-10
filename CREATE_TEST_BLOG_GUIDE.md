@@ -57,7 +57,7 @@ Open your browser and go to: `http://localhost:3000/studio`
 - Occupational Safety Specialist
 
 **Email:** sales@mvonoconsultants.com
-**Phone:** +254 720 270 694
+**Phone:** +254 701 868 849
 **Display Order:** 1
 
 4. Click "Publish"
@@ -131,7 +131,7 @@ With over 29 years of experience in safety management, Mvono Consultants provide
 Fire safety audits are essential investments in protecting what matters most—your people, property, and business operations. As Kenya continues to strengthen its safety regulations and enforcement, proactive fire safety management becomes increasingly important for business success.
 
 **Paragraph:**
-If your organization needs a comprehensive fire safety audit or wants to improve its fire safety management systems, Mvono Consultants is ready to help. Contact us today at sales@mvonoconsultants.com or +254 720 270 694 to schedule your fire safety audit.
+If your organization needs a comprehensive fire safety audit or wants to improve its fire safety management systems, Mvono Consultants is ready to help. Contact us today at sales@mvonoconsultants.com or +254 701 868 849 to schedule your fire safety audit.
 
 ### Step 6: Add SEO Information
 In the "SEO Information" section:
