@@ -117,7 +117,7 @@ const ContactSection = () => {
                   <Phone className="h-6 w-6 mt-1 mr-4 text-blue-400" />
                   <div>
                     <h4 className="font-medium">Phone</h4>
-                    <p className="text-slate-300">+254 720 270 694</p>
+                    <p className="text-slate-300">+254 701 868 849</p>
                   </div>
                 </div>
                 

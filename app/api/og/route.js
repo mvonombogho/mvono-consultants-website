@@ -45,7 +45,7 @@ export async function GET(request) {
       contact: {
         title: 'CONTACT US',
         subtitle: 'Get Expert Consultation Today',
-        description: '+254 720 270 694 • sales@mvonoconsultants.com',
+        description: '+254 701 868 849 • sales@mvonoconsultants.com',
         icons: ['📞', '📧', '📍'],
         iconLabels: ['Call', 'Email', 'Visit'],
         bgGradient: 'linear-gradient(135deg, #dc2626 0%, #ef4444 50%, #f87171 100%)',

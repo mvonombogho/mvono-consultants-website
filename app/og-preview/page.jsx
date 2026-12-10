@@ -28,7 +28,7 @@ const ogPages = [
     name: 'Contact Page',
     page: 'contact',
     title: 'Contact Us | Mvono Consultants',
-    description: 'Get expert consultation today. Call +254 720 270 694'
+    description: 'Get expert consultation today. Call +254 701 868 849'
   }
 ];
 

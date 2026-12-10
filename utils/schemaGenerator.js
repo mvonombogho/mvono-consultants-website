@@ -34,7 +34,7 @@ export const getOrganizationSchema = () => {
     'contactPoint': {
       '@type': 'ContactPoint',
       'contactType': 'Customer Service',
-      'telephone': '+254 720 270 694',
+      'telephone': '+254 701 868 849',
       'email': 'sales@mvonoconsultants.com'
     },
     'sameAs': [
@@ -141,7 +141,7 @@ export const getContactPageSchema = () => {
     'mainEntity': {
       '@type': 'Organization',
       'name': 'Mvono Consultants',
-      'telephone': '+254 720 270 694',
+      'telephone': '+254 701 868 849',
       'email': 'sales@mvonoconsultants.com',
       'address': {
         '@type': 'PostalAddress',

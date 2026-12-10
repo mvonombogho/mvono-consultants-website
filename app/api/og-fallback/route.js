@@ -30,7 +30,7 @@ export async function GET(request) {
       colors: { primary: '#dc2626', secondary: '#ef4444' },
       mainTitle: 'CONTACT US',
       subtitle: 'Get Expert Consultation Today',
-      description: '+254 720 270 694 • sales@mvonoconsultants.com'
+      description: '+254 701 868 849 • sales@mvonoconsultants.com'
     }
   };
   
