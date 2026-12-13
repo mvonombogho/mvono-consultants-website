@@ -47,6 +47,12 @@ export default function Navbar({ activePage }) {
             Services
           </Link>
           <Link 
+            href="/industries" 
+            className={`text-sm font-medium ${activePage === 'industries' ? 'text-blue-700' : 'text-slate-700 hover:text-blue-700'}`}
+          >
+            Industries
+          </Link>
+          <Link 
             href="/about" 
             className={`text-sm font-medium ${activePage === 'about' ? 'text-blue-700' : 'text-slate-700 hover:text-blue-700'}`}
           >
@@ -108,6 +114,13 @@ export default function Navbar({ activePage }) {
               onClick={() => setMobileMenuOpen(false)}
             >
               Services
+            </Link>
+            <Link 
+              href="/industries" 
+              className={`text-base font-medium ${activePage === 'industries' ? 'text-blue-700' : 'text-slate-700'}`}
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              Industries
             </Link>
             <Link 
               href="/about" 
